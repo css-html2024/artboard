@@ -1,0 +1,14 @@
+{
+  "Alice": {
+    "score": 21,
+    "time": 68
+  },
+  "Bob": {
+    "score": 17,
+    "time": 52
+  },
+  "Charlie": {
+    "score": 27,
+    "time": 78
+  }
+}
